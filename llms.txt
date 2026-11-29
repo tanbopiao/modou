@@ -1,0 +1,37 @@
+# Revival status
+
+> 墨斗 Modou — community revival of formik, build forms in React without the tears
+
+## About
+
+- Upstream project: https://github.com/jaredpalmer/formik
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: Apache-2.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- app/
+- docs/
+- e2e/
+- examples/
+- packages/
+- scripts/
+- website/
+
+## Key files
+- .all-contributorsrc
+- .eslintrc.js
+- .gitignore
+- .kodiak.toml
+- .nvmrc
+- .prettierrc
+- ACKNOWLEDGMENTS.md
+- LICENSE
+- MIGRATING-v2.md
+- NOTICE
